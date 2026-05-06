@@ -572,9 +572,4 @@ tests/
 
 ### Running Tests
 
-Tests use a standard Node.js test runner (Jest or Vitest) with jsdom for DOM simulation. The canvas context is mocked using a lightweight stub that records draw calls.
-
-```bash
-# Single run (no watch mode)
-npx vitest --run
-```
+Tests are run via a separate html output with vanilla js rather than a singular built artifact. Per requirements tests do not use any build tools since none are installed on development machine.
